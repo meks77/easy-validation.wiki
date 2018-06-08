@@ -31,7 +31,9 @@ isGreaterThan(10L).test(file.length()).throwIfInvalid("fileSize");
 isNotBlank().and(contains("e")).and(isInList(this::getValidCities)).test(cityName);
 ````
 #### with or
+````java
 isBlank().or(lengthIsMoreThan(12));
+````
 #### with or and and
 ````java
 isBlank().or(lengthIsMoreThan(12).and(contains("abc")));
