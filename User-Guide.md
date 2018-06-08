@@ -93,7 +93,7 @@ public class MyPersonService {
     }
 }
 ````
-##Validation result - Goal: fail fast on error
+## Validation result - Goal: fail fast on error
 The validation result is of type ValidationResult. You have the possibility either to do whatever you want with the 
 validation, or simply let it throw an exception
 ````java
