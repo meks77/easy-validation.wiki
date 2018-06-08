@@ -3,7 +3,7 @@ Using this guide you should be able to use the validation within just some minut
 # Maven Dependency
 see Quick-Start
 
-#Structure
+# Structure
 In the package at.meks.validation.validations are a package for validations for each java type. E.g. you'll find
 - date
 - list
@@ -140,7 +140,7 @@ public class PersonCreationValidator {
 ````
 ## Using error codes
 
-#TODO
+# TODO
 Examples for the Goals:
 - prefer java control structure against complex configuration, what gives quite more flexibility e.g. for caching of objects which needs to be fetched from somewhere
 - validators should be usable in dependency-injection environments
