@@ -26,13 +26,13 @@ isNotBlank().test(file.getName()).throwIfInvalid("fileName");
 isGreaterThan(10L).test(file.length()).throwIfInvalid("fileSize");
 ````
 ### combine more validations
-####with and
+#### with and
 ````java
 isNotBlank().and(contains("e")).and(isInList(this::getValidCities)).test(cityName);
 ````
-####with or
+#### with or
 isBlank().or(lengthIsMoreThan(12));
-####with or and and
+#### with or and and
 ````java
 isBlank().or(lengthIsMoreThan(12).and(contains("abc")));
 ````
