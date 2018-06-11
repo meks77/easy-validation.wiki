@@ -22,6 +22,8 @@ you find the same validations. The only difference is that in one class you can 
 class you can not.
 
 # Examples
+Some of the examples can also be found in the maven module easy-validations-examples.
+
 ## Simple Usage
 Simple use cases can be found in the Quick Start.
 
@@ -139,9 +141,12 @@ public class PersonCreationValidator {
 }
 ````
 ## Using error codes
+All validations exist 2 times. Once as you have seen in the other examples, and once with the possibility to set an 
+error code. E.g. the class StringValidations contains the same validations as StringValidationsWithErrorCode, but
+without the possibility to define an error code. 
 
-# TODO
-Examples for the Goals:
-- prefer java control structure against complex configuration, what gives quite more flexibility e.g. for caching of objects which needs to be fetched from somewhere
-- validators should be usable in dependency-injection environments
-- for legacy systems it should be possible to use error codes for each single validation
+How to use it?
+````java
+isNotBlank("000001").and(isNumeric("000002")).and(Integer::parseInt, isGreaterThan(15, "000003"));
+````
+For this example static imports of StringValidationsWithErrorCode and CommonValidationsWithErrorCode are used.
